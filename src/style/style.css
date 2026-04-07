@@ -1,0 +1,27 @@
+/* style.css */
+.screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+.loginBox {
+    background-color: white;
+    height: 40%;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.inputLogin {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.sectionLogin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
